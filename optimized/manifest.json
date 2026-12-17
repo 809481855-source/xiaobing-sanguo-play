@@ -1,4 +1,20 @@
 {
+  "assets/battle/backgrounds/camp.png": {
+    "file": "camp-3db67f661d61d057.webp",
+    "sha256": "ae3408e98c6ad3d3ab9ac0cc96245d44a5c0e2dbfccc506566b955e10c95cdec"
+  },
+  "assets/battle/backgrounds/guandu.png": {
+    "file": "guandu-b0c73afe6d3c2657.webp",
+    "sha256": "96dbc1b5670e8c677ad56d26531fd1826803a0c22664a2616ec37b6f01ec42f9"
+  },
+  "assets/battle/backgrounds/river.png": {
+    "file": "river-32b193b11fdc089e.webp",
+    "sha256": "bf6860b591cf3fffd77e61ab5a76159d249d0c4b18862d40d17bfb3b3bfa0a68"
+  },
+  "assets/battle/backgrounds/snow.png": {
+    "file": "snow-d12bdc18ba01b9ea.webp",
+    "sha256": "5fdbc2493bb7f5df8d0e270f4ab9a4559b01c08059b63861b9ef57db0e2df073"
+  },
   "assets/battle/cart-ally-axle.png": {
     "file": "cart-ally-axle-77fb47e7bfcc1c56.webp",
     "sha256": "3c6cbec47eb1676b3baf6ab5eb5b2250c643e58b09c8f5b6c0587e313b069451"
@@ -295,6 +311,14 @@
     "file": "hero-slot-b03f39db62235c05.webp",
     "sha256": "d1d998f9b98d4cf0678be6ea0bab3e4157146479a00bcab72b62dbbd5418a16c"
   },
+  "assets/battle/hud/hero-summon-fx.png": {
+    "file": "hero-summon-fx-21f50a46e04da291.webp",
+    "sha256": "1b025b9726a050071320398744165220b7dbbd65a1e72a22de64583f8f87dd49"
+  },
+  "assets/battle/hud/hero-upgrade-fx.png": {
+    "file": "hero-upgrade-fx-8de499e70c891789.webp",
+    "sha256": "12a085f25fac03bfe40c4f1a22e7fcca2a745c82a51eb4bba480b73d42cc2ea4"
+  },
   "assets/battle/hud/pause-button.png": {
     "file": "pause-button-85153be7311c50d0.webp",
     "sha256": "c5628f17ae53f48a010b9e8350d0d3d6dbec23a5abf53f87ed1c2947694f3fcc"
@@ -334,6 +358,10 @@
   "assets/battle/hud/refresh-heroes-button.png": {
     "file": "refresh-heroes-button-8d648dee633d932d.webp",
     "sha256": "50926dfe279b602553d34967338488a0780015e22c5da451c3f7ad7344b47f88"
+  },
+  "assets/battle/hud/slot-unlock-fx.png": {
+    "file": "slot-unlock-fx-08d77df1a3426268.webp",
+    "sha256": "6580d0e1f2a0557801db8611ff46be2a9353c9b221ed9b36544086bd88d32d46"
   },
   "assets/battle/hud/troop-hp-ally.png": {
     "file": "troop-hp-ally-0d34966778421bdf.webp",
@@ -400,8 +428,8 @@
     "sha256": "4acb424bb6e9caccff635b7d7185a5c9093c3954d5a5f502b5fdfbd851ae4e0a"
   },
   "assets/battle/terrain.png": {
-    "file": "terrain-bf00af531d7315ae.webp",
-    "sha256": "3fa2777878b135296f685278a49353379d05bb32791ebe3653044160c6477fde"
+    "file": "terrain-45db76cef004ce80.webp",
+    "sha256": "59d7eba9d8565c616ae31c726b894f98c6c2fe3068a3dbd02f188d44592b25be"
   },
   "assets/battle/troop-attacks/ally-archer.png": {
     "file": "ally-archer-173530159b8228a7.webp",
@@ -435,9 +463,21 @@
     "file": "enemy-lancer-10fb5683dc02c3c1.webp",
     "sha256": "7c940cb529bf0f2d9d0e5123288566a3db8efeadb1122d4f22f729e026eeb67c"
   },
+  "assets/battle/vfx/hero-skill-dissolve.png": {
+    "file": "hero-skill-dissolve-363335c64f2cabd1.webp",
+    "sha256": "d060c83652eceb9c004769346173491117af85ea0c1c4091ad96b58e88abe77d"
+  },
+  "assets/battle/vfx/hero-skill-enhanced.png": {
+    "file": "hero-skill-enhanced-e434a70cb14488f1.webp",
+    "sha256": "47fdacc686db0af3609f4e30167e8dfbac0825b68a47403ca4d92c4d5795ea26"
+  },
   "assets/battle/vfx/hero-skill-flame.png": {
     "file": "hero-skill-flame-9c16e0d7a38fd8e2.webp",
     "sha256": "52096a81e6ca5f04e852989c24b275117512ba28a107e97584b9c2fa675b1c6e"
+  },
+  "assets/battle/vfx/hero-skill-flight-loops.png": {
+    "file": "hero-skill-flight-loops-fd2f17bdfec674b6.webp",
+    "sha256": "0c5364fed5caac44b4de60eb9fe6266374fa19ce476ab83d457e94d559067502"
   },
   "assets/battle/vfx/hero-skill-halberd.png": {
     "file": "hero-skill-halberd-e86804da3b38b978.webp",
@@ -450,6 +490,10 @@
   "assets/battle/vfx/hero-skill-jade.png": {
     "file": "hero-skill-jade-36bd1d03ecc8be63.webp",
     "sha256": "1523a4ef435d8b118ca191a2dec35aa60a13ca2e6bef74cf27fcaea3ebededcc"
+  },
+  "assets/battle/vfx/hero-skill-muzzle.png": {
+    "file": "hero-skill-muzzle-e783e0026823689c.webp",
+    "sha256": "46720e7e8578f62eebaa82385ce3f97f813120cccdcf88786a4e3e38c56fd0ca"
   },
   "assets/battle/vfx/hero-skill-particles.png": {
     "file": "hero-skill-particles-33029f7328e90ba5.webp",
