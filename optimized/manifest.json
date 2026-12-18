@@ -163,9 +163,9 @@
     "file": "aura-41d4f400f3340a78.webp",
     "sha256": "7ad8cd194961e9248127b0eaefd214c0c0d47eabbebb0f46ec1a5ae3d6b6cf10"
   },
-  "assets/battle/hero-attacks/cao-cao.png": {
-    "file": "cao-cao-da67cf1e343a077e.webp",
-    "sha256": "8afa9f1940e7a05c8cfdedc2d8709c2c63e939a9ea1daa477152095a95ced22d"
+  "assets/battle/hero-attacks/cao-cao-trimmed.png": {
+    "file": "cao-cao-trimmed-430cbc556c92c0e7.webp",
+    "sha256": "b7d0d1712215a88de3a2cfb9f1b2153b171d73c956e1147eec1fefe1f2b74ab5"
   },
   "assets/battle/hero-attacks/diao-chan.png": {
     "file": "diao-chan-6ba82b37e121dcde.webp",
@@ -459,9 +459,9 @@
     "file": "ally-cavalry-e54db704cd5abe77.webp",
     "sha256": "3aadf1919d385364427340b07ebd997a78e9d68f3627cd3f7d8664f9a9eeb2fc"
   },
-  "assets/battle/troop-attacks/ally-guard.png": {
-    "file": "ally-guard-48debe6a00f43ad3.webp",
-    "sha256": "4b0e018b70b0611844ae3fc6754db45daa60c963911851b72122fe58141223f3"
+  "assets/battle/troop-attacks/ally-guard-trimmed.png": {
+    "file": "ally-guard-trimmed-35d3705526886d85.webp",
+    "sha256": "92fa79a193c3bdce5d6017c8b6e887d995dce7331b54f0456bf5aaac095a1842"
   },
   "assets/battle/troop-attacks/ally-lancer.png": {
     "file": "ally-lancer-ba2066e89c231ca8.webp",
@@ -495,9 +495,9 @@
     "file": "hero-skill-flame-9c16e0d7a38fd8e2.webp",
     "sha256": "52096a81e6ca5f04e852989c24b275117512ba28a107e97584b9c2fa675b1c6e"
   },
-  "assets/battle/vfx/hero-skill-flight-loops.png": {
-    "file": "hero-skill-flight-loops-fd2f17bdfec674b6.webp",
-    "sha256": "0c5364fed5caac44b4de60eb9fe6266374fa19ce476ab83d457e94d559067502"
+  "assets/battle/vfx/hero-skill-flight-loops-trimmed.png": {
+    "file": "hero-skill-flight-loops-trimmed-8229aa17a8de3260.webp",
+    "sha256": "1e9bbb4c8cbfb3570bc15917913aa7fea71db51e589e02e987d71f58c8518dfe"
   },
   "assets/battle/vfx/hero-skill-halberd.png": {
     "file": "hero-skill-halberd-e86804da3b38b978.webp",
