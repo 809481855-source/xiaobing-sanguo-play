@@ -143,6 +143,26 @@
     "file": "coin-ec14d0420af608b3.webp",
     "sha256": "b22054efbc1fbd257bd0407a091aff18f22b247e6aab9db797099513a1e8c38c"
   },
+  "assets/battle/elite-enemy/attacks-archer.png": {
+    "file": "attacks-archer-9379f15ac31efd5a.webp",
+    "sha256": "5fb23c65bf1cdc3c5dfd8894c543e1661763e025eee155ca4463a6c5c77a52d4"
+  },
+  "assets/battle/elite-enemy/attacks-cavalry.png": {
+    "file": "attacks-cavalry-2b962772f2c59eca.webp",
+    "sha256": "09f44f7d8faecc3969026269c967cbcfb108b7543c7dd5ae10ab00fce3e699ba"
+  },
+  "assets/battle/elite-enemy/attacks-guard.png": {
+    "file": "attacks-guard-f774c1971530dc95.webp",
+    "sha256": "71968f17cb8a289fe0ced39ae07bc8269a1830dc67c8b5443a695d634176dac1"
+  },
+  "assets/battle/elite-enemy/attacks-lancer.png": {
+    "file": "attacks-lancer-976c2d0c29cccc2a.webp",
+    "sha256": "3677f9c6674f34fe2b2fd9403b01cebd5b5c7cd9691d187d19b071b9d1889060"
+  },
+  "assets/battle/elite-enemy/aura.png": {
+    "file": "aura-41d4f400f3340a78.webp",
+    "sha256": "7ad8cd194961e9248127b0eaefd214c0c0d47eabbebb0f46ec1a5ae3d6b6cf10"
+  },
   "assets/battle/hero-attacks/cao-cao.png": {
     "file": "cao-cao-da67cf1e343a077e.webp",
     "sha256": "8afa9f1940e7a05c8cfdedc2d8709c2c63e939a9ea1daa477152095a95ced22d"

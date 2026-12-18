@@ -5,11 +5,25 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <title>小兵三国 · 战斗界面</title>
   <link rel="icon" href="data:,">
+  <style>
+    #startup-loading { position:fixed; inset:0; z-index:9999; background:#211713; color:#555; font:14px system-ui,sans-serif; }
+    #startup-loading[hidden] { display:none; }
+    #startup-stage { position:absolute; width:min(100vw, 45vh); height:min(100vh, 222.222222vw); left:50%; top:50%; transform:translate(-50%, -50%); background:#fff; }
+    #startup-progress { position:absolute; left:10%; right:10%; bottom:9%; text-align:center; font-size:min(3.889vw, 1.75vh); }
+    #startup-track { height:min(2.222vw, 1vh); background:#e7e7e7; border-radius:999px; overflow:hidden; margin-top:min(1.389vw, .625vh); }
+    #startup-fill { height:100%; width:0; background:#e6a756; transition:width .15s; }
+    #startup-retry { margin-top:14px; padding:8px 24px; }
+  </style>
   <link rel="stylesheet" href="style.css?v=d78b11b3ceb81205">
-  <meta name="battle-core-images" content="core-images-6bf04ff1055152ad.bin">
-  <meta name="battle-core-mirror" content="https://cdn.jsdelivr.net/gh/809481855-source/xiaobing-sanguo-play@551b2e30d942b4a2fee3e2ea789b6b2f7966eb08/core-images-6bf04ff1055152ad.bin">
+  <meta name="battle-core-images" content="core-images-df1f2c1fba416e83.bin">
 </head>
 <body>
+  <div id="startup-loading" role="status" aria-live="polite">
+    <div id="startup-stage"><div id="startup-progress"><span id="startup-label">正在加载游戏资源 0%</span>
+      <div id="startup-track" role="progressbar" aria-label="资源加载进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="startup-fill"></div></div>
+      <button id="startup-retry" hidden>重新加载</button>
+    </div></div>
+  </div>
   <div id="preview-viewport" role="region" aria-label="游戏预览" tabindex="0">
     <div id="preview-stage">
       <div id="preview-frame">
@@ -22,6 +36,14 @@
       </div>
     </div>
   </div>
-  <script type="module" src="game.js?v=01ed1e2276c3a6e1"></script>
+  <script>
+    setTimeout(function () {
+      if (document.documentElement.dataset.startupRunning) return;
+      document.getElementById('startup-label').textContent = '游戏启动失败，请检查网络后重试';
+      var retry = document.getElementById('startup-retry');
+      retry.hidden = false; retry.onclick = function () { location.reload(); };
+    }, 25000);
+  </script>
+  <script type="module" src="game.js?v=1f8ffe5036abc555"></script>
 </body>
 </html>
