@@ -1,0 +1,10 @@
+﻿# 小兵三国 · 音乐署名 / Music credits
+
+Composed by PeriTune / Sei Mutsuki (むつき醒).
+
+- Login, main menu, and preparation: “Folk_Chinese” (2018), https://peritune.com/blog/2018/01/14/folk_chinese/
+- Battle: “Wuxia2 (Guzheng & Pipa)” (2018), https://peritune.com/blog/2018/10/13/wuxia2/
+
+Both compositions and source recordings are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+
+Changes: excerpted from the author's free Ogg loop downloads (Folk_Chinese bars 1–8; Wuxia2 bars 9–24), with short edge fades, mono downmix, peak adjustment, and conversion to 22.05 kHz PCM16 WAV. No paid WAV source was used. The sound effects are separate original project assets.
