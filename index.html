@@ -14,15 +14,26 @@
     #startup-fill { height:100%; width:0; background:#e6a756; transition:width .15s; }
     #startup-retry { margin-top:14px; padding:8px 24px; }
   </style>
+  <script>
+    // Keep this independent of the game module and the external stylesheet.
+    var startupTime = Date.now();
+    var startupWatchdog = setInterval(function () {
+      var overlay = document.getElementById('startup-loading');
+      if (!overlay) return;
+      if (overlay.hidden || overlay.dataset.failed) { clearInterval(startupWatchdog); return; }
+      if (Date.now() - (Number(overlay.dataset.progressAt) || startupTime) >= 25000) {
+        document.getElementById('startup-label').textContent = '网络较慢，仍在加载。也可点击重新加载';
+        document.getElementById('startup-retry').hidden = false;
+      }
+    }, 1000);
+  </script>
   <link rel="stylesheet" href="style.css?v=d78b11b3ceb81205">
-  <meta name="battle-core-images" content="core-images-fdb2e281d0c8d5a7.bin">
-  <meta name="battle-core-mirror" content="https://cdn.jsdelivr.net/gh/809481855-source/xiaobing-sanguo-play@d32e144b0e78a14d4eb17c2cf20895eb1242700d/core-images-fdb2e281d0c8d5a7.bin">
 </head>
 <body>
   <div id="startup-loading" role="status" aria-live="polite">
     <div id="startup-stage"><div id="startup-progress"><span id="startup-label">正在加载游戏资源 0%</span>
       <div id="startup-track" role="progressbar" aria-label="资源加载进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="startup-fill"></div></div>
-      <button id="startup-retry" hidden>重新加载</button>
+      <button id="startup-retry" type="button" onclick="location.reload()" hidden>重新加载</button>
     </div></div>
   </div>
   <div id="preview-viewport" role="region" aria-label="游戏预览" tabindex="0">
@@ -37,14 +48,6 @@
       </div>
     </div>
   </div>
-  <script>
-    setTimeout(function () {
-      if (document.documentElement.dataset.startupRunning) return;
-      document.getElementById('startup-label').textContent = '游戏启动失败，请检查网络后重试';
-      var retry = document.getElementById('startup-retry');
-      retry.hidden = false; retry.onclick = function () { location.reload(); };
-    }, 25000);
-  </script>
-  <script type="module" src="game.js?v=6fe370eec213e217"></script>
+  <script type="module" src="game-a2cc0a6e15dc7f84.js"></script>
 </body>
 </html>
