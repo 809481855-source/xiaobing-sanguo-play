@@ -1,4 +1,108 @@
 {
+  "assets/battle/atlases/elite-attacks-01.png": {
+    "file": "elite-attacks-01-3e7a352affa3fc5a.webp",
+    "sha256": "8fabe99ab7ba320d0a95107b7a0df1649b33c20bd3616ff50f9608b854b2be32"
+  },
+  "assets/battle/atlases/elite-attacks-02.png": {
+    "file": "elite-attacks-02-211c28c50d65f5e2.webp",
+    "sha256": "5d8615eccdd9d4424b499adc42ed4b0b0306bbd2391b563b19bf06135b8e2164"
+  },
+  "assets/battle/atlases/hero-attacks-01.png": {
+    "file": "hero-attacks-01-e32f000518b55990.webp",
+    "sha256": "79e3cf62f44e8cc339532cbbf93ad36bdfedc2a78d8136ef91f2757d94f6bfea"
+  },
+  "assets/battle/atlases/hero-attacks-02.png": {
+    "file": "hero-attacks-02-6e57a75ebce85a67.webp",
+    "sha256": "9d691bb4288d5024299d36e6f9b083f5969c3604b1d8f207ee20438ef1ec57e7"
+  },
+  "assets/battle/atlases/hero-attacks-03.png": {
+    "file": "hero-attacks-03-6a8b97dae6f75d82.webp",
+    "sha256": "338128df2acdc5eb412018d49d476b3576ce3c79b040a8a91b2dbc3dbf231e56"
+  },
+  "assets/battle/atlases/hero-attacks-04.png": {
+    "file": "hero-attacks-04-7fb365fe74c3513b.webp",
+    "sha256": "feae081f277cf4aa994866bc9013c116b08dd3ab9f9130b88d55cbfbf8191f21"
+  },
+  "assets/battle/atlases/hero-attacks-05.png": {
+    "file": "hero-attacks-05-f48dfede43a691e3.webp",
+    "sha256": "e53131e22b53e16ef9ede38f6b256abf551731d1e41253b862da8edcc0c5bd45"
+  },
+  "assets/battle/atlases/skill-cao-cao-01.png": {
+    "file": "skill-cao-cao-01-34aafe59b61b2370.webp",
+    "sha256": "c59a0effb87dcad53155bd57f22f5435525ac499a80853db7c89aab22429068b"
+  },
+  "assets/battle/atlases/skill-flame-01.png": {
+    "file": "skill-flame-01-d672c42a58dbcde7.webp",
+    "sha256": "332be01eefa96b0ccea6cf4bd8ac43809fe68e9c46123c9c43f3964cc0eea465"
+  },
+  "assets/battle/atlases/skill-flight-loops-01.png": {
+    "file": "skill-flight-loops-01-a1405bc80ecc2a8e.webp",
+    "sha256": "6f5ed320e44072c20b5a0863560a31aa4f8a8e5bd14415420a2c18165c4836ea"
+  },
+  "assets/battle/atlases/skill-halberd-01.png": {
+    "file": "skill-halberd-01-5a691a2ee0b452a6.webp",
+    "sha256": "1228c464c4b23affad2fa0d5b219da681bcfc0973df5940986ba0f5308f815aa"
+  },
+  "assets/battle/atlases/skill-iron-01.png": {
+    "file": "skill-iron-01-7b52806edfee9348.webp",
+    "sha256": "e255a5515103b88698879a96bb8e5fa5419c25e80a84841f66086bdff08dabc8"
+  },
+  "assets/battle/atlases/skill-jade-01.png": {
+    "file": "skill-jade-01-422d9cd761914c33.webp",
+    "sha256": "bbf3f3f5ae9dcc155a8692f09ae6f7cbadafc2e2a38079c8bc9be7324dd2e1c5"
+  },
+  "assets/battle/atlases/skill-liu-bei-01.png": {
+    "file": "skill-liu-bei-01-d0f6ba90ec7c02fb.webp",
+    "sha256": "44fe26e611bbdccba181cfcf756f9d9eedd6fac4f3b612f5c7a044d2838fa40e"
+  },
+  "assets/battle/atlases/skill-petal-01.png": {
+    "file": "skill-petal-01-ee35a14bd6de8d8a.webp",
+    "sha256": "c5c1f686522599fe9e12e8a41d74065c80bfa9275e4d5e5529bbdba4451563fc"
+  },
+  "assets/battle/atlases/skill-satellite-01.png": {
+    "file": "skill-satellite-01-ccdc9d75a87acde7.webp",
+    "sha256": "28eaa94359ae4a29cbf7be94b6ece83236b48a8544e0c76b4ff9ad64f354448f"
+  },
+  "assets/battle/atlases/skill-shadow-01.png": {
+    "file": "skill-shadow-01-22074e3bc4085aa2.webp",
+    "sha256": "ccf7943dead36f0860a53f7bc76590d3a8a08d473351748d1e46e30caafdabf3"
+  },
+  "assets/battle/atlases/skill-shared-01.png": {
+    "file": "skill-shared-01-6a8d3cb42f7dec35.webp",
+    "sha256": "d5947a48773758142f279434ff2da361147371c3fa1f16b1f708b97685955467"
+  },
+  "assets/battle/atlases/skill-thunder-01.png": {
+    "file": "skill-thunder-01-e2fa6b1742e9faeb.webp",
+    "sha256": "d8417c5e051862b3ee4b6af274c34e5b520612b7714f5dc79ccbebd96a2df77f"
+  },
+  "assets/battle/atlases/skill-twin-01.png": {
+    "file": "skill-twin-01-51915e020c283fb5.webp",
+    "sha256": "1aa8d1d28f1caf51b287dfc0aba0c32dc67be5edce7fa9a3acd77011d1fa55f0"
+  },
+  "assets/battle/atlases/skill-wake-01.png": {
+    "file": "skill-wake-01-1ef49aab92b97db7.webp",
+    "sha256": "c487d896fccc7b3764f5ac669e8893e7afdee3080a59f8faf9d7fa9912f2ea9c"
+  },
+  "assets/battle/atlases/skill-wind-01.png": {
+    "file": "skill-wind-01-29033410167c160b.webp",
+    "sha256": "4938bad28b86af0614778060aa066ae1d83c42361c8de97f3881bd1e12626f4a"
+  },
+  "assets/battle/atlases/troop-attacks-ally-01.png": {
+    "file": "troop-attacks-ally-01-143e4d1d76710e2a.webp",
+    "sha256": "f8108742f3dd359b02fd82db32466458b0e73c1448b98cf0ecb0fc89e3f01bdd"
+  },
+  "assets/battle/atlases/troop-attacks-ally-02.png": {
+    "file": "troop-attacks-ally-02-37e4ace1d58137cc.webp",
+    "sha256": "aaf70cc3202000ab8137bcbf49f69874a93e4cc01fe2ddc1952d22e44e52a2b0"
+  },
+  "assets/battle/atlases/troop-attacks-enemy-01.png": {
+    "file": "troop-attacks-enemy-01-89cf64b3b13ea3ca.webp",
+    "sha256": "ad43a0f51fc7291578c467e7afa1096abae74e3a9715ada92fc83dd2a7ce1bda"
+  },
+  "assets/battle/atlases/troop-attacks-enemy-02.png": {
+    "file": "troop-attacks-enemy-02-1b7eb8b12151f1de.webp",
+    "sha256": "d2ba5757b40535165739a2023d9767d55dcfc7eff2fb7ed4fd88a032622847d8"
+  },
   "assets/battle/cart-ally-axle.png": {
     "file": "cart-ally-axle-77fb47e7bfcc1c56.webp",
     "sha256": "3c6cbec47eb1676b3baf6ab5eb5b2250c643e58b09c8f5b6c0587e313b069451"
@@ -127,61 +231,9 @@
     "file": "coin-ec14d0420af608b3.webp",
     "sha256": "b22054efbc1fbd257bd0407a091aff18f22b247e6aab9db797099513a1e8c38c"
   },
-  "assets/battle/elite-enemy/attacks-archer.png": {
-    "file": "attacks-archer-9379f15ac31efd5a.webp",
-    "sha256": "5fb23c65bf1cdc3c5dfd8894c543e1661763e025eee155ca4463a6c5c77a52d4"
-  },
-  "assets/battle/elite-enemy/attacks-cavalry.png": {
-    "file": "attacks-cavalry-2b962772f2c59eca.webp",
-    "sha256": "09f44f7d8faecc3969026269c967cbcfb108b7543c7dd5ae10ab00fce3e699ba"
-  },
-  "assets/battle/elite-enemy/attacks-guard.png": {
-    "file": "attacks-guard-f774c1971530dc95.webp",
-    "sha256": "71968f17cb8a289fe0ced39ae07bc8269a1830dc67c8b5443a695d634176dac1"
-  },
-  "assets/battle/elite-enemy/attacks-lancer.png": {
-    "file": "attacks-lancer-976c2d0c29cccc2a.webp",
-    "sha256": "3677f9c6674f34fe2b2fd9403b01cebd5b5c7cd9691d187d19b071b9d1889060"
-  },
   "assets/battle/elite-enemy/aura.png": {
     "file": "aura-41d4f400f3340a78.webp",
     "sha256": "7ad8cd194961e9248127b0eaefd214c0c0d47eabbebb0f46ec1a5ae3d6b6cf10"
-  },
-  "assets/battle/hero-attacks/cao-cao-trimmed.png": {
-    "file": "cao-cao-trimmed-430cbc556c92c0e7.webp",
-    "sha256": "b7d0d1712215a88de3a2cfb9f1b2153b171d73c956e1147eec1fefe1f2b74ab5"
-  },
-  "assets/battle/hero-attacks/diao-chan.png": {
-    "file": "diao-chan-6ba82b37e121dcde.webp",
-    "sha256": "c85677578a65e5096158e53bceffadb7192ac93507eeac3f125a79357c23d4c5"
-  },
-  "assets/battle/hero-attacks/guan-yu.png": {
-    "file": "guan-yu-a61302bd32ea93f3.webp",
-    "sha256": "568e87cc05c039035194244788339f79290e4bd51e85a2bbaa834f45a0021201"
-  },
-  "assets/battle/hero-attacks/liu-bei.png": {
-    "file": "liu-bei-ef267a3ef1611b7f.webp",
-    "sha256": "b6ceae49c4ddcf0638d25b447bebfd0de205cd3def72cdad9bf80cbf85bb5a30"
-  },
-  "assets/battle/hero-attacks/lu-bu.png": {
-    "file": "lu-bu-759525e6304545e7.webp",
-    "sha256": "53d6b041323b1858fe4fd0ad285ccd03ecd9ae00587ea5f6e704885db54223de"
-  },
-  "assets/battle/hero-attacks/sima-yi.png": {
-    "file": "sima-yi-abf7bf7485a95020.webp",
-    "sha256": "6cdc93efbf63805bdc07d5b01fe654d7c12cda8f66fa29588e04fe6f8a9f2a81"
-  },
-  "assets/battle/hero-attacks/zhang-fei.png": {
-    "file": "zhang-fei-14b75433ab0293bd.webp",
-    "sha256": "e5c04a03e16c791ef9f4824ca31b3ef8d6f03d6caa8f4c7188e3b5b20e200a96"
-  },
-  "assets/battle/hero-attacks/zhou-yu.png": {
-    "file": "zhou-yu-09d248135f0de6c0.webp",
-    "sha256": "cd3e1ccca6b56862ed0d7f477557afec42936cfee21f593e0776ea0cb5a134db"
-  },
-  "assets/battle/hero-attacks/zhuge-liang.png": {
-    "file": "zhuge-liang-8ebd369512a8e66f.webp",
-    "sha256": "0f10a8bfb2017cb395e6d7f6978f092deaec253ba01491d9a74bb766f6c89e84"
   },
   "assets/battle/hero-cao-cao.png": {
     "file": "hero-cao-cao-a43e041b6be59ce4.webp",
@@ -430,101 +482,5 @@
   "assets/battle/lord-sword.png": {
     "file": "lord-sword-4d7072ac37f6058f.webp",
     "sha256": "4acb424bb6e9caccff635b7d7185a5c9093c3954d5a5f502b5fdfbd851ae4e0a"
-  },
-  "assets/battle/troop-attacks/ally-archer.png": {
-    "file": "ally-archer-173530159b8228a7.webp",
-    "sha256": "277136e4d8b7e46ce08158ea0e91b3cda6cce84df952c2744f75c83a85e660f8"
-  },
-  "assets/battle/troop-attacks/ally-cavalry.png": {
-    "file": "ally-cavalry-e54db704cd5abe77.webp",
-    "sha256": "3aadf1919d385364427340b07ebd997a78e9d68f3627cd3f7d8664f9a9eeb2fc"
-  },
-  "assets/battle/troop-attacks/ally-guard-trimmed.png": {
-    "file": "ally-guard-trimmed-35d3705526886d85.webp",
-    "sha256": "92fa79a193c3bdce5d6017c8b6e887d995dce7331b54f0456bf5aaac095a1842"
-  },
-  "assets/battle/troop-attacks/ally-lancer.png": {
-    "file": "ally-lancer-ba2066e89c231ca8.webp",
-    "sha256": "02faac74f1dd0044530c5149405201db09495be32ca44d5d2215f5a4aa688c42"
-  },
-  "assets/battle/troop-attacks/enemy-archer.png": {
-    "file": "enemy-archer-8d2c6cd1ce4d617e.webp",
-    "sha256": "51d6bc406eb1ab5d417f982e4aefe315f3c24db7a372ee78138d72c8d2e8606a"
-  },
-  "assets/battle/troop-attacks/enemy-cavalry.png": {
-    "file": "enemy-cavalry-5abb12ee6b6dc15e.webp",
-    "sha256": "84c3c13ddcdfdd9dcc1ef6b42726e929156eb62f260234f85329c94a2281c3d3"
-  },
-  "assets/battle/troop-attacks/enemy-guard.png": {
-    "file": "enemy-guard-df4d477146288a5f.webp",
-    "sha256": "1b3ceb057bb194fdcaf8a85663b578c2252dda50c97fa1a63bcd71c4e7b9ea9a"
-  },
-  "assets/battle/troop-attacks/enemy-lancer.png": {
-    "file": "enemy-lancer-10fb5683dc02c3c1.webp",
-    "sha256": "7c940cb529bf0f2d9d0e5123288566a3db8efeadb1122d4f22f729e026eeb67c"
-  },
-  "assets/battle/vfx/hero-skill-dissolve-trimmed.png": {
-    "file": "hero-skill-dissolve-trimmed-797c1ffc7e8c62d1.webp",
-    "sha256": "6d176999529561f4950aec2bc6ad1999ac5debd64b089c2c6249d3f8a7bd92ae"
-  },
-  "assets/battle/vfx/hero-skill-enhanced-trimmed.png": {
-    "file": "hero-skill-enhanced-trimmed-7df2ed8492f64fd5.webp",
-    "sha256": "924331da44befd6d1ecce56e43ccb51f676ad7229ca60d541f05ddfa9dda6708"
-  },
-  "assets/battle/vfx/hero-skill-flame.png": {
-    "file": "hero-skill-flame-9c16e0d7a38fd8e2.webp",
-    "sha256": "52096a81e6ca5f04e852989c24b275117512ba28a107e97584b9c2fa675b1c6e"
-  },
-  "assets/battle/vfx/hero-skill-flight-loops-trimmed.png": {
-    "file": "hero-skill-flight-loops-trimmed-8229aa17a8de3260.webp",
-    "sha256": "1e9bbb4c8cbfb3570bc15917913aa7fea71db51e589e02e987d71f58c8518dfe"
-  },
-  "assets/battle/vfx/hero-skill-halberd.png": {
-    "file": "hero-skill-halberd-e86804da3b38b978.webp",
-    "sha256": "f2eaeb82e272f5752b0043994c5185aa53ba1194ced10853461dd4874f9bb088"
-  },
-  "assets/battle/vfx/hero-skill-iron.png": {
-    "file": "hero-skill-iron-3007a63ae5e8bc97.webp",
-    "sha256": "2b89b9b27d5dc84d0dc9ac1f10d2762eaa8bd9b7c69cbb09b5925e9af8f46fff"
-  },
-  "assets/battle/vfx/hero-skill-jade.png": {
-    "file": "hero-skill-jade-36bd1d03ecc8be63.webp",
-    "sha256": "1523a4ef435d8b118ca191a2dec35aa60a13ca2e6bef74cf27fcaea3ebededcc"
-  },
-  "assets/battle/vfx/hero-skill-muzzle-trimmed.png": {
-    "file": "hero-skill-muzzle-trimmed-352b8c800d2b4cfe.webp",
-    "sha256": "691f50bc50ccfc727871427c4ba6937ff74f04d005d783ff2e2a7b7d665e2d17"
-  },
-  "assets/battle/vfx/hero-skill-particles-trimmed.png": {
-    "file": "hero-skill-particles-trimmed-e7dc84ee57a8db12.webp",
-    "sha256": "b37c89af6b646c27c52f383bca363872c4237a26afb74f8cba523dccd87feb4a"
-  },
-  "assets/battle/vfx/hero-skill-petal.png": {
-    "file": "hero-skill-petal-6635729d95ed5d97.webp",
-    "sha256": "e8dc193aa90503790ba90e5e44949137af773860cb75c56a2bb20e4bd780d82b"
-  },
-  "assets/battle/vfx/hero-skill-satellite-trimmed.png": {
-    "file": "hero-skill-satellite-trimmed-ccdc9d75a87acde7.webp",
-    "sha256": "28eaa94359ae4a29cbf7be94b6ece83236b48a8544e0c76b4ff9ad64f354448f"
-  },
-  "assets/battle/vfx/hero-skill-shadow.png": {
-    "file": "hero-skill-shadow-868a386644a13c96.webp",
-    "sha256": "5498a162426414cf9d06ae13a7d0cad72cf7eea15ab1420c2fba1f54ac06e0c8"
-  },
-  "assets/battle/vfx/hero-skill-thunder.png": {
-    "file": "hero-skill-thunder-5543ef4031f3d58b.webp",
-    "sha256": "291fbcdb7422c26542bc33b58ce884ee96fb5b70497e77572359ea8e99e41f1e"
-  },
-  "assets/battle/vfx/hero-skill-twin.png": {
-    "file": "hero-skill-twin-f1acad7af32ac434.webp",
-    "sha256": "6f2153afd35fd9a539333358dad9491c97b66e580f3b0af194e035a6f85d6b8c"
-  },
-  "assets/battle/vfx/hero-skill-wake.png": {
-    "file": "hero-skill-wake-21c52129779c0ab4.webp",
-    "sha256": "5c42a8bac02df49fd2a3e85d8f52b75555b5a536fc1e09977a143e93b8dc1648"
-  },
-  "assets/battle/vfx/hero-skill-wind-trimmed.png": {
-    "file": "hero-skill-wind-trimmed-fb1e54af7b72723d.webp",
-    "sha256": "79afff1fd683314c2d835e4a947be51bb7bce2f8918bba40dc573cedf34791a4"
   }
 }
