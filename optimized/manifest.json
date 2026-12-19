@@ -1,19 +1,19 @@
 {
   "assets/battle/backgrounds/camp.png": {
-    "file": "camp-3db67f661d61d057.webp",
-    "sha256": "ae3408e98c6ad3d3ab9ac0cc96245d44a5c0e2dbfccc506566b955e10c95cdec"
+    "file": "camp-8ce0cd21a6b532ba.webp",
+    "sha256": "0be5038d34f454f37bfb9ef3bb5b555b69f82e232c4acb3479a436632b6867ea"
   },
-  "assets/battle/backgrounds/guandu.png": {
-    "file": "guandu-b0c73afe6d3c2657.webp",
-    "sha256": "96dbc1b5670e8c677ad56d26531fd1826803a0c22664a2616ec37b6f01ec42f9"
+  "assets/battle/backgrounds/coast.png": {
+    "file": "coast-d2437f256b94f774.webp",
+    "sha256": "7bc0a3c7727548411c99512d0a2b50c0544577f423eddb3dfb2145b5aefbfb53"
   },
-  "assets/battle/backgrounds/river.png": {
-    "file": "river-32b193b11fdc089e.webp",
-    "sha256": "bf6860b591cf3fffd77e61ab5a76159d249d0c4b18862d40d17bfb3b3bfa0a68"
+  "assets/battle/backgrounds/dunes.png": {
+    "file": "dunes-51d392169dcf121c.webp",
+    "sha256": "fe001df85f743c89e8bbf3a072dfd54044cbc8e3b6c7f3c8642cda58449ed6b8"
   },
-  "assets/battle/backgrounds/snow.png": {
-    "file": "snow-d12bdc18ba01b9ea.webp",
-    "sha256": "5fdbc2493bb7f5df8d0e270f4ab9a4559b01c08059b63861b9ef57db0e2df073"
+  "assets/battle/backgrounds/meadow.png": {
+    "file": "meadow-673dcc5318e78420.webp",
+    "sha256": "3768afedd14d67cb03b0843dc48e705f5f6451265b082a5a5aa0b4ac27f82faf"
   },
   "assets/battle/cart-ally-axle.png": {
     "file": "cart-ally-axle-77fb47e7bfcc1c56.webp",
@@ -448,8 +448,8 @@
     "sha256": "4acb424bb6e9caccff635b7d7185a5c9093c3954d5a5f502b5fdfbd851ae4e0a"
   },
   "assets/battle/terrain.png": {
-    "file": "terrain-45db76cef004ce80.webp",
-    "sha256": "59d7eba9d8565c616ae31c726b894f98c6c2fe3068a3dbd02f188d44592b25be"
+    "file": "terrain-d76b69c1a6b75bba.webp",
+    "sha256": "e64f5b53a7c15fadd2bce3c2feb4006acf63ef905ae53df36dac03298629e424"
   },
   "assets/battle/troop-attacks/ally-archer.png": {
     "file": "ally-archer-173530159b8228a7.webp",
