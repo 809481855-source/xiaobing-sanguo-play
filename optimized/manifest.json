@@ -482,5 +482,9 @@
   "assets/battle/lord-sword.png": {
     "file": "lord-sword-4d7072ac37f6058f.webp",
     "sha256": "4acb424bb6e9caccff635b7d7185a5c9093c3954d5a5f502b5fdfbd851ae4e0a"
+  },
+  "assets/login/login-psd.png": {
+    "file": "login-psd-ffc90497f1ab3791.webp",
+    "sha256": "a19d53cb539fc8ad13fbfe2d332a8924248297ae32254a34b5870388472ae8a6"
   }
 }
