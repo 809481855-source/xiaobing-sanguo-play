@@ -483,6 +483,82 @@
     "file": "lord-sword-4d7072ac37f6058f.webp",
     "sha256": "4acb424bb6e9caccff635b7d7185a5c9093c3954d5a5f502b5fdfbd851ae4e0a"
   },
+  "assets/battle/recruit-atlases/elite1-01.png": {
+    "file": "elite1-01-6d3bfcdd20ae84bd.webp",
+    "sha256": "97ea56927a010ce06202109fe7db03db50e30ec883bc5a6b006c16f5f7b57124"
+  },
+  "assets/battle/recruit-atlases/elite1-02.png": {
+    "file": "elite1-02-0211a8511b067a52.webp",
+    "sha256": "64d3d333ef8c4ab93f5310579b187f64d986ad68bc338490cd821fca6959e827"
+  },
+  "assets/battle/recruit-atlases/elite1-03.png": {
+    "file": "elite1-03-19e9f8ff9dd5f120.webp",
+    "sha256": "1d5863bce53408985885c97a0b434569a5ed1be54a681ee98a77a1ee9c252b81"
+  },
+  "assets/battle/recruit-atlases/elite2-01.png": {
+    "file": "elite2-01-c86152324a372619.webp",
+    "sha256": "bd83d3504e8159f3545c04f091f35d055ee12b3aadfa507dea4bb356dcbccde6"
+  },
+  "assets/battle/recruit-atlases/elite2-02.png": {
+    "file": "elite2-02-abd15205da3f1011.webp",
+    "sha256": "41682e955ad372220c19bf54141f38c9be6b71afb2b2f115c7a5b8444954f1fd"
+  },
+  "assets/battle/recruit-atlases/elite2-03.png": {
+    "file": "elite2-03-08bcf41a6e28dd3f.webp",
+    "sha256": "3bb83b42085e95644a9107d6a33b9b77d5aa6c191b57f25dee9e68d3a58dbe60"
+  },
+  "assets/battle/recruit-atlases/troop1-01.png": {
+    "file": "troop1-01-68e9c4b6ec4d5c46.webp",
+    "sha256": "0bf7b297ec300e48fe9d4f9d1efb2ffd4166554437735d93ca0b9484914dfd92"
+  },
+  "assets/battle/recruit-atlases/troop1-02.png": {
+    "file": "troop1-02-4cba0b9a4d12bc78.webp",
+    "sha256": "5157f757310e34fa04d10fa2d6890c2e2e60b23df1666e351551fa86d93eb190"
+  },
+  "assets/battle/recruit-atlases/troop1-03.png": {
+    "file": "troop1-03-378e1eb537e2f32f.webp",
+    "sha256": "c3c0f587eac5a408c97499081418c8bd72d8f1f201df05a669f2adf6b2652793"
+  },
+  "assets/battle/recruit-atlases/troop2-01.png": {
+    "file": "troop2-01-215095a640bfbf47.webp",
+    "sha256": "ad8a8b27cce4e5ad4529cdc6548ca48f11d952eaacb157d585f6d2dac6726c60"
+  },
+  "assets/battle/recruit-atlases/troop3-01.png": {
+    "file": "troop3-01-c4521dc7876bf33b.webp",
+    "sha256": "27bf473d3f6821207ffecb65776e7644aa7c714c8fe6b317d4e16a2e1965d51b"
+  },
+  "assets/battle/recruit-atlases/troop3-02.png": {
+    "file": "troop3-02-f115eab991d57a06.webp",
+    "sha256": "ac64bed2ea00ad7bba60be25d7ab38191abdfff493603ecc7c448cd93164a08f"
+  },
+  "assets/battle/recruit-atlases/troop3-03.png": {
+    "file": "troop3-03-a58a721de1fc4aec.webp",
+    "sha256": "4cb788319592d20227cbae72bf46f66acba20055d8db3d01270cabd38dbf9054"
+  },
+  "assets/battle/recruit-atlases/troop4-01.png": {
+    "file": "troop4-01-7283c3647e129e6e.webp",
+    "sha256": "d2daae038106f411db8ba141b9a316b795752afad47f89ca81227986942fbe75"
+  },
+  "assets/battle/recruit-atlases/troop4-02.png": {
+    "file": "troop4-02-36ef7df0884d6858.webp",
+    "sha256": "9f0c9167a49c58dbb202f6b12ea0cd1de744e764b2032279fb16c9158c7b3c47"
+  },
+  "assets/battle/recruit-atlases/troop4-03.png": {
+    "file": "troop4-03-b9dbcab2a89c6f71.webp",
+    "sha256": "37dcae8733d09f53ec7bc2f60995756067c254c94f4a91ebefeec68690b7c1d0"
+  },
+  "assets/battle/recruit-atlases/troop5-01.png": {
+    "file": "troop5-01-2374f666a8a962d1.webp",
+    "sha256": "2d03061613d761a36ebdbc54248fdca02d882712780a07c2bb6cb5cfd5b6b15f"
+  },
+  "assets/battle/recruit-atlases/troop5-02.png": {
+    "file": "troop5-02-c317a08e05010c26.webp",
+    "sha256": "2523bf4a7549ff0a65b264a3506ccd4e452c929799d7fa57d159b5236a5813e1"
+  },
+  "assets/battle/recruit-atlases/troop5-03.png": {
+    "file": "troop5-03-ed18cd66637d8ee5.webp",
+    "sha256": "6a11389a36c5478153b203dff993d92ac641d0574693df9d2ac3a745f1a121f8"
+  },
   "assets/login/login-psd.png": {
     "file": "login-psd-ffc90497f1ab3791.webp",
     "sha256": "a19d53cb539fc8ad13fbfe2d332a8924248297ae32254a34b5870388472ae8a6"
